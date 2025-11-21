@@ -1,3 +1,4 @@
+import './app.css'
 import Card from "./day2/Card";
 
 const App = ()=>{

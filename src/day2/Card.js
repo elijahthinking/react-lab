@@ -5,14 +5,14 @@ const Card = (file, title)=>{
 //const fileName= data.file;
 //const {file} =data;
 return(
-  <div className="card">
+  <div className="Card">
     <div className="img-wrap">
       <img src={`/images/day${file}.png`} alt="day1이미지"/>
      
-      <h2>Day1</h2>
+      <h2>{title}</h2>
     </div>
   </div>
-)
+);
 }
 
 export default Card;
