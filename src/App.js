@@ -1,7 +1,10 @@
 
 import './app.css'
-import Card from "./day2/Card";
-import State from './day2/State';
+// import ListWrap from './day3/ListWrap';
+// import Card from "./day2/Card";
+// import State from './day2/State';
+// import Parent from './day3/Parent';
+import Event from './day4/Event';
 
 const App = ()=>{
   return (
@@ -12,7 +15,12 @@ const App = ()=>{
     // <Card file='day2' title='day2'/>
     // <Card file='krewday' title='krewday'/>
     // </div>
-    <State/>
+    // <State/>
+    <div className='app'>
+    {/* <Parent/> */}
+    {/* <ListWrap/> */}
+    <Event/>
+    </div>
   );
 }
 export default App;
