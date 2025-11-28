@@ -4,7 +4,10 @@ import './app.css'
 // import Card from "./day2/Card";
 // import State from './day2/State';
 // import Parent from './day3/Parent';
-import Event from './day4/Event';
+// import Event from './day4/Event';
+// import EventChange from './day4/EventChange';
+// import EventClick from './day4/EventClick';
+import Style from './day5/Style';
 
 const App = ()=>{
   return (
@@ -19,7 +22,10 @@ const App = ()=>{
     <div className='app'>
     {/* <Parent/> */}
     {/* <ListWrap/> */}
-    <Event/>
+    {/* <Event/> */}
+    {/* <EventClick/> */}
+    {/* <EventChange/> */}
+    <Style/>
     </div>
   );
 }

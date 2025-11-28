@@ -2,7 +2,7 @@
 
 const Event = () => {
   return (
-    <div>Event</div>
+    <div id="event-page">Event</div>
   )
 }
 
